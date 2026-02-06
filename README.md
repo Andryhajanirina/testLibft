@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by hramaher.*
+*This project has been created as part of the 42 curriculum by XXX.*
 
 ## Description
 **libft** is the first project in the 42 curriculum and serves as a foundation for all future C projects. The goal is to recreate a personal C library containing reimplementations of standard C library functions, along with additional utility functions that will be useful throughout the curriculum.
